@@ -1,0 +1,23 @@
+{
+    "common": {
+        "suite_config": {
+            "admin_user": "tungng@gmail.com"
+        }
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {
+                "base_url": "https://dev.myapp.com"
+            },
+            "case_config": {
+                "CASE_001": {}
+            }
+        },
+        "cloud": {
+            "suite_config": {
+                "base_url": "https://cloud.myapp.com"
+            },
+            "case_config": {}
+        }
+    }
+}

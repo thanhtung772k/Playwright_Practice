@@ -1,0 +1,46 @@
+{
+    "common": {
+        "suite_config": {
+            "timeout": 30000,
+            "retry": 2
+        },
+        "case_config": {
+            "CASE_001": {
+                "username": "default_user",
+                "expected_title": "Dashboard"
+            },
+            "CASE_002": {
+                "username": "admin_user",
+                "expected_title": "Admin Panel"
+            }
+        }
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {
+                "admin_user": "admin-dev@gmail.com"
+            },
+            "case_config": {
+                "CASE_001": {
+                    "cart": "Book 01"
+                },
+                "CASE_002": {
+                    "cart": "Book 10"
+                }
+            }
+        },
+        "cloud": {
+            "suite_config": {
+                "admin_user": "admin-product-GGSUGUDGF@gmail.com"
+            },
+            "case_config": {
+                "CASE_001": {
+                    "cart": "Book 03"
+                },
+                "CASE_002": {
+                    "cart": "Book 30"
+                }
+            }
+        }
+    }
+}
